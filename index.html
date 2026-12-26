@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Резервные копии · rclone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="./" class="brand">
+      <svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 26a7 7 0 0 1-1-14 11 11 0 0 1 21 3 6 6 0 0 1-2 11"/>
+        <rect x="14" y="23" width="12" height="10" rx="2"/>
+        <path d="M17 23v-3a3 3 0 0 1 6 0v3"/>
+      </svg>
+      rclone
+    </a>
+    <span>Личный проект</span>
+  </header>
+  <main>
+    <h1>Зашифрованные копии в Google Drive</h1>
+    <p class="lead">Я использую <a href="https://rclone.org/">rclone</a>, чтобы хранить резервные копии своих файлов в личном Google Диске и восстанавливать их при необходимости.</p>
+    <section>
+      <h2>Как это работает</h2>
+      <p>Перед отправкой rclone шифрует содержимое файлов, их имена и названия вложенных папок. Для восстановления нужны ключи, которые хранятся отдельно от копий в Диске.</p>
+      <h2>Зачем нужен вход через Google</h2>
+      <p>Я разрешаю приложению создавать, проверять и скачивать копии через Google Drive API. Разрешение <code>drive.file</code> ограничивает доступ файлами, которые приложение создало или которые ему явно открыли.</p>
+    </section>
+    <p>Это описание личной настройки. Здесь нет регистрации или загрузки файлов. Официальная документация доступна на <a href="https://rclone.org/crypt/">rclone.org</a>.</p>
+  </main>
+  <footer>
+    <a href="./">Главная</a>
+    <a href="privacy.html">Политика конфиденциальности</a>
+  </footer>
+</body>
+</html>
